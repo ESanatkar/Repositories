@@ -1,0 +1,7 @@
+{
+    "python.testing.pytestArgs": [
+        "PDI1"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
